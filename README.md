@@ -15,6 +15,7 @@ Hago herramientas y datos abiertos que funcionan sin servidor, sin rastreadores 
 
 | Proyecto | Qué es |
 |---|---|
+| [cubeta](https://github.com/lluis-ridao/cubeta) | Revelador RAW completo en el navegador (CR2, CR3, NEF, ARW, RAF, DNG) a 16 bits con LibRaw en WebAssembly y WebGL2, sin subir la foto. Software libre (GPL-3.0) · [usarlo](https://www.lluisridao.com/herramientas/revelar-raw-online/) |
 | [herramientas-foto](https://github.com/lluis-ridao/herramientas-foto) | Herramientas gratis de fotografía en el navegador: medidas para redes 2026, difuminar caras en fotos de calle… ([pruébalas](https://www.lluisridao.com/herramientas/)) |
 | [enllano-datos](https://github.com/lluis-ridao/enllano-datos) | Datos abiertos de España que se actualizan solos cada día: software libre, energía, privacidad · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24165630.svg)](https://doi.org/10.5281/zenodo.24165630) |
 | [bcndades-seguiments](https://github.com/lluis-ridao/bcndades-seguiments) | Seguimientos diarios de «La ciutat avui» en [bcndades.cat](https://bcndades.cat): Barcelona explicada con datos |
